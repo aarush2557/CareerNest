@@ -2,7 +2,9 @@ import dotenv from "dotenv";
 import mongoose from "mongoose";
 import bcrypt from "bcrypt";
 import User from "../models/User.js";
+import dns from "node:dns";
 dotenv.config();
+dns.setServers(["8.8.8.8", "8.8.4.4"]);
 async function main() {
   const { MONGODB_URI, ADMIN_NAME, ADMIN_EMAIL, ADMIN_PASSWORD } = process.env;
   if (!MONGODB_URI || !ADMIN_EMAIL || !ADMIN_PASSWORD) throw new Error("Set MONGODB_URI, ADMIN_EMAIL and ADMIN_PASSWORD in backend/.env");
