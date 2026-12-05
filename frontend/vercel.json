@@ -2,7 +2,7 @@
   "rewrites": [
     {
       "source": "/api/:path*",
-      "destination": "https://job-portal-1-nbnz.onrender.com/api/:path*"
+      "destination": "https://careernest-5ya4.onrender.com/api/:path*"
     }
   ]
 }
